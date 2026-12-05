@@ -1,0 +1,10 @@
+{
+  "nametag": "Steve",
+  "camera_index": 0,
+  "frame_width": 1280,
+  "frame_height": 720,
+  "mirror": true,
+  "show_tracking_box": true,
+  "nametag_offset_y": 35,
+  "smoothing": 0.35
+}
