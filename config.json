@@ -1,10 +1,11 @@
 {
-  "nametag": "itsF4LCON",
+  "nametag": "Steve",
   "camera_index": 0,
+  "camera_name": "",
   "frame_width": 1280,
   "frame_height": 720,
   "mirror": true,
-  "show_tracking_box": true,
-  "nametag_offset_y": 35,
+  "show_tracking_box": false,
+  "nametag_offset_y": 25,
   "smoothing": 0.35
 }

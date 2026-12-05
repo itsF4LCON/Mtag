@@ -19,8 +19,8 @@ class Settings:
     frame_width: int = 1280
     frame_height: int = 720
     mirror: bool = True
-    show_tracking_box: bool = True
-    nametag_offset_y: int = 35
+    show_tracking_box: bool = False
+    nametag_offset_y: int = 25
     smoothing: float = 0.35
 
     @classmethod

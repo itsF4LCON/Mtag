@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 
 from mtag.config import Settings
-from mtag.overlay import draw_hud, draw_minecraft_nametag, draw_tracking_box
+from mtag.overlay import draw_minecraft_nametag, draw_tracking_box
 from mtag.tracker import FaceBox, FaceTracker
 
 
@@ -50,7 +50,6 @@ class TestMtag(unittest.TestCase):
 
         draw_tracking_box(frame, face)
         draw_minecraft_nametag(frame, face, settings.nametag, offset_y=settings.nametag_offset_y)
-        draw_hud(frame, settings, tracking_active=True)
 
         self.assertFalse(np.array_equal(before, frame))
 
