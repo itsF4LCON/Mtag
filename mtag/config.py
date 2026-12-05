@@ -15,6 +15,7 @@ class Settings:
 
     nametag: str = "Steve"
     camera_index: int = 0
+    camera_name: str = ""
     frame_width: int = 1280
     frame_height: int = 720
     mirror: bool = True
@@ -42,6 +43,7 @@ class Settings:
         # Clamp/validate numeric ranges so corrupted configs stay safe.
         merged["nametag"] = str(merged["nametag"]).strip() or defaults["nametag"]
         merged["camera_index"] = max(0, int(merged["camera_index"]))
+        merged["camera_name"] = str(merged["camera_name"]).strip()
         merged["frame_width"] = max(320, int(merged["frame_width"]))
         merged["frame_height"] = max(240, int(merged["frame_height"]))
         merged["mirror"] = bool(merged["mirror"])

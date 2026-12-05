@@ -29,6 +29,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Webcam device index (default: from config.json).",
     )
     parser.add_argument(
+        "--device",
+        type=str,
+        default=None,
+        help="DirectShow camera name on Windows (e.g. 'Abridge Webcam').",
+    )
+    parser.add_argument(
         "--config",
         type=Path,
         default=DEFAULT_CONFIG_PATH,
@@ -52,6 +58,9 @@ def main(argv: list[str] | None = None) -> int:
         changed = True
     if args.camera is not None and args.camera >= 0:
         settings.camera_index = args.camera
+        changed = True
+    if args.device is not None:
+        settings.camera_name = args.device.strip()
         changed = True
     if changed:
         settings.save(args.config)
